@@ -7,9 +7,11 @@ linkage mechanism
 it plays a crucial role in pattern drawing bot.
 enables precise and smooth motion.
 source:
+
 youtube video-
 
 https://youtu.be/WnRz8R7bjAY?si=-7KlriRbUDOj0a35
+
 https://youtu.be/pXAyUXoGPkA?si=Ih640_iLzuE1AqpR
 
 Supporting stand (Platform)
