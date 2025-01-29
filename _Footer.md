@@ -1,65 +1,65 @@
 Motor and Adapter selection
 7.1 MOTOR SIZING CALCULATIONS
 X-AXIS MOTOR CALCULATIONS:
-Mass of the base plate = 1.19*57.6 = 68.544gms
+Mass of the base plate =
 
-Mass of the side plates = 0.74*2=1.48gms
+Mass of the side plates = 
 
-Mass of the threaded rod = 8.73*24.72=215gms
+Mass of the threaded rod =
 
-Mass of the plain rod = 8.03 * 23.55= 189 gms
+Mass of the plain rod = 
 
-Mass of motor base plate = 1.19 * 5.22= 6.21gms
+Mass of motor base plate =
 
-Mass of the spring holder = 1.19 * 160 = 19.04gms
+Mass of the spring holder = 
 
-Mass of the pen holder = 39.04 gms
+Mass of the pen holder = 
 
-Total weight=538.31*10=5383.1 N
+Total weight=
 
-Coefficient of friction between the nut and the lead screw=0.13
+Coefficient of friction between the nut and the lead screw=
 
-The net horizontal force=0.13*5383.1=699.80N BACK DRIVING TORQUE REQUIRED= 275N-mm
+The net horizontal force=
 
-TOTAL TORQUE(INCLUDING F.O.S=1.5)=275*1.5=413N-MM
+TOTAL TORQUE
 
 THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
 
 Y-AXIS MOTOR CALCULATIONS:
-Mass of the base plate = 1.19*57.6 = 68.544gms
+Mass of the base plate = 
 
-Mass of the side plates = 0.74*2=1.48gms
+Mass of the side plates = 
 
-Mass of the threaded rod = 8.73*24.72=215gms
+Mass of the threaded rod = 
 
-Mass of the plain rod = 8.03 * 23.55= 189 gms
+Mass of the plain rod = 
 
-Mass of motor base plate = 1.19 * 5.22= 6.21gms
+Mass of motor base plate = 
 
-Total weight=5325.1gms
+Total weight=
 
-Coefficient of friction between the nut and the lead screw=0.13
+Coefficient of friction between the nut and the lead screw=
 
-The net horizontal force=0.13*5325.1=692.263
+The net horizontal force=
 
-BACK DRIVING TORQUE REQUIRED= 250N-mm
+BACK DRIVING TORQUE REQUIRED= 
 
-TOTAL TORQUE(INCLUDING F.O.S=1.5)=250*1.5=375N-MM
+TOTAL TORQUE
 
 THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
 
 Z-AXIS MOTOR CALCULATIONS:
-TOTAL MASS TO BE LIFTED=58.08gms
+TOTAL MASS TO BE LIFTED=
 
-TOTAL FORCE=569.76N
+TOTAL FORCE=
 
-Torque=0.04N-m
+Torque=
 
 THEREFORE:-THE MOTOR SELECTED IS 9GM SERRVO MOTOR WHICH CAN PRODUCE A TORQUE OF 100GMS-CM HAS AA CURRENT RATING OF 650mA
 
 7.2 ADAPTER CALCULATIONS:
 ADAPTER SELECTION:
-POWER VALUE=2 * 5 * 1.2=12V
+POWER VALUE=
 
 BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.
 
